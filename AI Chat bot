@@ -1,0 +1,16 @@
+# 🤖 AI Chatbot (Python)
+
+## 📌 Description
+This is a simple AI chatbot built using Python. It interacts with users through text input and provides basic responses.
+
+## 🚀 Features
+- Responds to greetings
+- Answers simple questions
+- Exit command functionality
+
+## 🛠️ Technologies Used
+- Python
+
+## ▶️ How to Run
+```bash
+python3 ai_chatbot.py
